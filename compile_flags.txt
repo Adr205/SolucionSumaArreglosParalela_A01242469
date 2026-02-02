@@ -1,0 +1,4 @@
+-std=c++17
+-I/opt/homebrew/opt/libomp/include
+-I/opt/homebrew/Cellar/libomp/21.1.8/include
+-fopenmp
